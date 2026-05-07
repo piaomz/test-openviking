@@ -1,0 +1,1 @@
+console.log("codein typescript file")
